@@ -1,5 +1,9 @@
 # PROBLEMA 4: VIDEOTECA DIGITAL
+#Jose Daniel Ramírez Murcia
+#Ingeniería en IA y ciencia de datos
 # Curso: Fundamentos de Programacion - UNAD
+#Autoría propia
+
 # El programa cuenta los titulos que cumplen dos criterios:
 # calificacion minima y ano de lanzamiento minimo.
 
